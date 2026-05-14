@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="card_radius">28dp</dimen>
+    <dimen name="grid_spacing">12dp</dimen>
+</resources>

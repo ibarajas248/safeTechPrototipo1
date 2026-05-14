@@ -1,0 +1,14 @@
+<resources>
+    <color name="brand_primary">#6750A4</color>
+    <color name="brand_primary_dark">#4F378B</color>
+    <color name="brand_secondary">#00B8A9</color>
+    <color name="bg_start">#F7F2FF</color>
+    <color name="bg_end">#EAF7FF</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_soft">#F8FAFC</color>
+    <color name="text_main">#101828</color>
+    <color name="text_muted">#667085</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="nav_selected">#6750A4</color>
+    <color name="nav_unselected">#64748B</color>
+</resources>

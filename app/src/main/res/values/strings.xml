@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">SAFETECH Panel</string>
+    <string name="search_hint">Buscar operaciones, agentes o reportes</string>
+    <string name="hero_title">Centro de control SAFETECH</string>
+    <string name="hero_subtitle">Demo para seguimiento, control y administracion de operaciones de seguridad privada.</string>
+</resources>
